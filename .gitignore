@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+
+# Env file (VERY important for security)
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS related
+.DS_Store
+Thumbs.db
+
+# Optional VS Code settings
+.vscode/
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# dotenv backups or test files
+.env.test
+.env.backup
